@@ -1,19 +1,23 @@
 **To create a custom Admin theme, take the following steps:**
 
-*Create a theme directory.*
+**Step 1: Create a custome admin theme**
 
 1. Add a declaration theme.xml
 2. Add registration.php
 3. Optionally change theme logo
 
-**Activate Theme**
+**Step 2: Apply an Admin theme**
+1. Add a new custom module
+2. Specify the custom Admin theme in di.xml
+3. Update components to apply the Admin theme
 
 
 Each step is described further.
 
 ***
+**Step 1: Create a custome admin theme**
 
-**1. Add a declaration theme.xml**
+*1. Add a declaration theme.xml*
 
 _Create a theme directory_
 In the app/design/adminhtml directory create a new <Vendor>/<admin_theme> directory.
@@ -113,3 +117,77 @@ app/design/adminhtml/Magento/MLAConnect/Magento_Theme/layout/default.xml
 <img width="366" height="338" alt="image" src="https://github.com/user-attachments/assets/c34cd03d-e716-4c2a-ad3a-f50a5b97c480" />
 
 
+***
+
+**Step 2: Apply an Admin theme**
+
+*1. Add a new custom module*
+
+_The module must load after the Magento_Theme module._
+
+Lets Create a Custom module
+app/code/MLAConnect/Backend/registration.php
+
+<pre><code><?php
+\Magento\Framework\Component\ComponentRegistrar::register(
+    \Magento\Framework\Component\ComponentRegistrar::MODULE,
+    'MLAConnect_Backend',
+    __DIR__
+);</code></pre>
+
+app/code/MLAConnect/Backend/etc/module.xml
+(The module must load after the Magento_Theme module)
+
+<pre><code><?xml version="1.0"?>
+<!--
+/**
+ * Copyright © 2025 MLAConnect. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="MLAConnect_Backend">
+    	<sequence>
+    		<module name="Magento_Theme"/>
+    	</sequence>
+    </module>
+</config></code></pre>
+
+*2. Specify the custom Admin theme in di.xml*
+
+app/code/MLAConnect/Backend/etc/di.xml
+
+<pre><code><?xml version="1.0"?>
+<!--
+/**
+* Copyright © 2025 MLAConnect, Inc. All rights reserved.
+* See COPYING.txt for license details.
+*/
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- Admin theme. Start -->
+    <type name="Magento\Theme\Model\View\Design">
+        <arguments>
+             <argument name="themes" xsi:type="array">
+                 <item name="adminhtml" xsi:type="string">Magento/MLAConnect</item>
+             </argument>
+         </arguments>
+    </type>
+    <!-- Admin theme. End -->
+</config></code></pre>
+
+app/code/MLAConnect/Backend/i18n/en_US.csv
+
+<pre><code>"Magento Admin Panel","MLA Connect Admin Panel"</code></pre>
+
+<img width="366" height="262" alt="image" src="https://github.com/user-attachments/assets/8ed43b43-2a1b-4ae5-87a8-faf03040fb56" />
+
+***
+
+*3. Update components to apply the Admin theme*
+
+_For your changes to take effect, you need to update components. For this, run the *bin/magento setup:upgrade* command in your command line. If prompted, also run *bin/magento setup:di:compile*. Then run *bin/magento cache:clean* to clear the cache._
+
+*After running the setup:upgrade command, you should see the new theme entry in the theme table. If you encounter any static content deployment errors, first verify that the parent theme declaration is correct. If the declaration is valid, delete the newly added theme entry from the theme table and recompile the project.*
+
+<img width="1485" height="189" alt="image" src="https://github.com/user-attachments/assets/7212a7f4-2963-4473-bfac-dfc95e0ccf02" />
