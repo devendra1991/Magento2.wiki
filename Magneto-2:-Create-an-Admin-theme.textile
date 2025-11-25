@@ -1,0 +1,115 @@
+**To create a custom Admin theme, take the following steps:**
+
+*Create a theme directory.*
+
+1. Add a declaration theme.xml
+2. Add registration.php
+3. Optionally change theme logo
+
+**Activate Theme**
+
+
+Each step is described further.
+
+***
+
+**1. Add a declaration theme.xml**
+
+_Create a theme directory_
+In the app/design/adminhtml directory create a new <Vendor>/<admin_theme> directory.
+
+_Add a declaration theme.xml_
+
+Ex: app/design/adminhtml/Magento/MLAConnect/theme.xml
+
+_In the theme directory, add theme.xml containing at least the theme name and the parent theme name. We recommend you to inherit from the default Admin theme: *Magento/backend*._
+
+<pre><code><?xml version="1.0"?>
+<!--
+/**
+* Copyright © 2025 MLAConnect, Inc. All rights reserved.
+* See COPYING.txt for license details.
+*/
+-->
+<theme xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Config/etc/theme.xsd">
+    <title>MLA-Connect Admin Theme</title>
+    <parent>Magento/backend</parent>
+</theme></code></pre>
+
+**2. Add registration.php**
+
+_In your theme directory, create a registration.php file._ 
+
+Ex: app/design/adminhtml/Magento/MLAConnect/registration.php
+
+<pre><code><?php
+/**
+ * Copyright [first year code created] Adobe
+ * All rights reserved.
+ */
+use \Magento\Framework\Component\ComponentRegistrar;
+ComponentRegistrar::register(ComponentRegistrar::THEME, 'adminhtml/Magento/MLAConnect', __DIR__);</code></pre>
+
+**3. Optionally change theme logo**
+
+_In the default Magento/backend theme lib/web/images/magento-logo.svg is used as theme logo. To override it, in your theme directory, create a web/images sub-directory, and add your custom file named magento-logo.svg._
+
+_To customize the Admin theme logo:_
+
+Create a new XML file in the theme named: 
+app/design/adminhtml/<Vendor>/<theme>/Magento_Backend/layout/admin_login.xml and
+app/design/adminhtml/<Vendor>/<theme>/Magento_Theme/layout/default.xml
+
+ex: 
+app/design/adminhtml/Magento/MLAConnect/Magento_Backend/layout/admin_login.xml
+app/design/adminhtml/Magento/MLAConnect/Magento_Theme/layout/default.xml
+
+*admin_login.xml*
+
+<pre><code><?xml version="1.0"?>
+<!--
+/**
+* Copyright © 2025 MLAConnect, Inc. All rights reserved.
+* See COPYING.txt for license details.
+*/
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="admin-login" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="logo">
+            <arguments>
+                <argument name="logo_image_src" xsi:type="string">images/magento-logo.svg</argument>
+                <argument name="logo_width" xsi:type="number">150</argument>
+                <argument name="logo_height" xsi:type="number">80</argument>
+            </arguments>
+        </referenceBlock>
+    </body>
+ </page></code></pre>
+
+<pre><code>Add your custom logo to the app/design/adminhtml/<Vendor>/<theme>/web/images/ directory.and </code></pre>
+
+*default.xml*
+
+<pre><code><?xml version="1.0"?>
+<!--
+/**
+* Copyright © 2025 MLAConnect, Inc. All rights reserved.
+* See COPYING.txt for license details.
+*/
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="admin-1column" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>        
+        <referenceContainer name="header">
+            <block class="Magento\Backend\Block\Page\Header" name="logo" before="-">
+                <arguments>
+                    <argument name="show_part" xsi:type="string">logo</argument>
+                    <argument name="edition" translate="true" xsi:type="string">Community Edition</argument>
+                    <argument name="logo_image_src" xsi:type="string">images/magento-icon.svg</argument>
+                </arguments>
+            </block>       
+        </referenceContainer>
+    </body>
+</page></code></pre>
+
+<img width="366" height="338" alt="image" src="https://github.com/user-attachments/assets/c34cd03d-e716-4c2a-ad3a-f50a5b97c480" />
+
+
