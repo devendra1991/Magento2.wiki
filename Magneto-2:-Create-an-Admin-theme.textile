@@ -191,3 +191,12 @@ _For your changes to take effect, you need to update components. For this, run t
 *After running the setup:upgrade command, you should see the new theme entry in the theme table. If you encounter any static content deployment errors, first verify that the parent theme declaration is correct. If the declaration is valid, delete the newly added theme entry from the theme table and recompile the project.*
 
 <img width="1485" height="189" alt="image" src="https://github.com/user-attachments/assets/7212a7f4-2963-4473-bfac-dfc95e0ccf02" />
+
+***
+
+Verify on frontend admin panel
+<img width="612" height="618" alt="image" src="https://github.com/user-attachments/assets/6194bcc8-df70-41c3-b054-8b64dc46d8d3" />
+
+<img width="612" height="618" alt="image" src="https://github.com/user-attachments/assets/da972c53-6fee-473e-beed-dc6053bfbfd0" />
+
+***
