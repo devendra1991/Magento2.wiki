@@ -194,7 +194,8 @@ _For your changes to take effect, you need to update components. For this, run t
 
 ***
 
-Verify on frontend admin panel
+**Verify on frontend admin panel**
+
 <img width="612" height="618" alt="image" src="https://github.com/user-attachments/assets/6194bcc8-df70-41c3-b054-8b64dc46d8d3" />
 
 <img width="612" height="618" alt="image" src="https://github.com/user-attachments/assets/da972c53-6fee-473e-beed-dc6053bfbfd0" />
