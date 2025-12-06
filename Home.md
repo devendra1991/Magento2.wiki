@@ -246,10 +246,10 @@ Tools | JIRA, Confluence, PHPStorm, VS Code
 <li data-start="4784" data-end="4867">
 <ul>
 <li>
-<p data-start="4786" data-end="4867"><strong data-start="4786" data-end="4805">Certifications: Adobe Certified Professional: </strong> <a data-start="4806" data-end="4865" rel="noopener" target="_new" class="decorated-link" href="https://certification.adobe.com/credential/verify/985fe0fb-6788-11f0-9b2a-42010a400fc3">https://certification.adobe.com/credential/verify/985fe0fb-6788-11f0-9b2a-42010a400fc3</a></p>
+<p data-start="4786" data-end="4867"><strong data-start="4786" data-end="4805">Certifications: Adobe Certified Professional: </strong> <a data-start="4806" data-end="4865" rel="noopener" target="_new" class="decorated-link" target="_blank" href="https://certification.adobe.com/credential/verify/985fe0fb-6788-11f0-9b2a-42010a400fc3">https://certification.adobe.com/credential/verify/985fe0fb-6788-11f0-9b2a-42010a400fc3</a></p>
 </li>
 <li>
-<p data-start="4786" data-end="4867"><strong data-start="4786" data-end="4805">Certifications: Adobe Certified Expert: </strong> <a data-start="4806" data-end="4865" rel="noopener" target="_new" class="decorated-link" href="https://certification.adobe.com/credential/verify/989fcdb4-6788-11f0-9b2a-42010a400fc3">https://certification.adobe.com/credential/verify/989fcdb4-6788-11f0-9b2a-42010a400fc3</a></p>
+<p data-start="4786" data-end="4867"><strong data-start="4786" data-end="4805">Certifications: Adobe Certified Expert: </strong> <a data-start="4806" data-end="4865" rel="noopener" target="_new" target="_blank" class="decorated-link" href="https://certification.adobe.com/credential/verify/989fcdb4-6788-11f0-9b2a-42010a400fc3">https://certification.adobe.com/credential/verify/989fcdb4-6788-11f0-9b2a-42010a400fc3</a></p>
 </li>
 </ul>
 </li></ul>
