@@ -90,10 +90,10 @@ I specialize in <strong data-start="1323" data-end="1346">architecture design</s
 <h2 data-start="2475" data-end="2499">🏆 <strong data-start="2481" data-end="2499">Certifications</strong></h2>
 <ul data-start="2500" data-end="2653">
 <li data-start="2500" data-end="2557">
-<p data-start="2502" data-end="2557"><strong data-start="2502" data-end="2555">Adobe Certified Expert – Adobe Commerce Developer</strong></p>
+<p data-start="2502" data-end="2557"><strong data-start="2502" data-end="2555">Adobe Certified Expert – Adobe Commerce Developer</strong> <a target="_blank" href="https://certification.adobe.com/credential/verify/985fe0fb-6788-11f0-9b2a-42010a400fc3"> Click here </a></p>
 </li>
 <li data-start="2558" data-end="2621">
-<p data-start="2560" data-end="2621"><strong data-start="2560" data-end="2619">Adobe Certified Professional – Adobe Commerce Developer</strong></p>
+<p data-start="2560" data-end="2621"><strong data-start="2560" data-end="2619">Adobe Certified Professional – Adobe Commerce Developer</strong> <a target="_blank" href="https://certification.adobe.com/credential/verify/989fcdb4-6788-11f0-9b2a-42010a400fc3"> Click here </a> </p>
 </li>
 <li data-start="2622" data-end="2653">
 <p data-start="2624" data-end="2653"><strong data-start="2624" data-end="2653">Agile with Atlassian Jira</strong></p>
@@ -244,12 +244,5 @@ Tools | JIRA, Confluence, PHPStorm, VS Code
 <p data-start="4744" data-end="4783"><strong data-start="4744" data-end="4754">Email:</strong> <a data-start="4755" data-end="4781" class="decorated-link cursor-pointer" rel="noopener">guptadevendra123@gmail.com<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
 </li>
 <li data-start="4784" data-end="4867">
-<ul>
-<li>
-<p data-start="4786" data-end="4867"><strong data-start="4786" data-end="4805">Certifications: Adobe Certified Professional: </strong> <a data-start="4806" data-end="4865" rel="noopener" target="_new" class="decorated-link" target="_blank" href="https://certification.adobe.com/credential/verify/985fe0fb-6788-11f0-9b2a-42010a400fc3">https://certification.adobe.com/credential/verify/985fe0fb-6788-11f0-9b2a-42010a400fc3</a></p>
-</li>
-<li>
-<p data-start="4786" data-end="4867"><strong data-start="4786" data-end="4805">Certifications: Adobe Certified Expert: </strong> <a data-start="4806" data-end="4865" rel="noopener" target="_new" target="_blank" class="decorated-link" href="https://certification.adobe.com/credential/verify/989fcdb4-6788-11f0-9b2a-42010a400fc3">https://certification.adobe.com/credential/verify/989fcdb4-6788-11f0-9b2a-42010a400fc3</a></p>
-</li>
-</ul>
+
 </li></ul>
