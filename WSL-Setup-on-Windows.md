@@ -256,13 +256,30 @@ sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] https://mirrors.ocf.berk
 
 ## Install MariaDB 11
 
+**Update your system**
+
+`sudo apt update && sudo apt -y upgrade`
+
+**Add MariaDB APT repository**
+
+`curl -LsS https://downloads.mariadb.com/MariaDB/mariadb_repo_setup | sudo bash -s -- --mariadb-server-version=11.4`
+
+Expected output from command execution.
+
+<img width="1344" height="193" alt="image" src="https://github.com/user-attachments/assets/e120f677-dbee-46cb-8a45-19826078243f" />
+
+**Install MariaDB server / client**
+
 `sudo apt update`
 
-`sudo apt install -y mariadb-server mariadb-client`
+`sudo apt -y install mariadb-server mariadb-client`
 
 **Verify version:**
 
 `mariadb --version`
+
+<img width="951" height="43" alt="image" src="https://github.com/user-attachments/assets/7e129a81-f13e-4f60-8768-485992b793d9" />
+
 
 ## Secure MariaDB installation
 
