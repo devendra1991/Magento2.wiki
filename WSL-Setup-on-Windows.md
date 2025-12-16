@@ -250,8 +250,11 @@ Use `tail -f opensearch.log` to watch logs.
 ## Add MariaDB repository
 
 sudo apt update
+
 sudo apt install -y software-properties-common dirmngr apt-transport-https ca-certificates
+
 sudo apt-key adv --fetch-keys 'https://mariadb.org/mariadb_release_signing_key.asc'
+
 sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] https://mirrors.ocf.berkeley.edu/mariadb/repo/11.0/ubuntu $(lsb_release -cs) main'
 
 ## Install MariaDB 11
