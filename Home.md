@@ -6,9 +6,10 @@
 
 ***
 
-1. [Magneto 2: Create an Admin theme](https://github.com/devendra1991/Magento2/wiki/Magneto-2:-Create-an-Admin-theme)
-2. [WSL Setup for Windows OS](https://github.com/devendra1991/Magento2/wiki/WSL-Setup-on-Windows)
-3. [Magento Installation using composer](https://github.com/devendra1991/Magento2/wiki/Magento-Installation-using-composer)
+1. [WSL Setup for Windows OS](https://github.com/devendra1991/Magento2/wiki/WSL-Setup-on-Windows)
+2. [Magento Installation using composer](https://github.com/devendra1991/Magento2/wiki/Magento-Installation-using-composer)
+3. [Magneto 2: Create an Admin theme](https://github.com/devendra1991/Magento2/wiki/Magneto-2:-Create-an-Admin-theme)
+
 
 
 ***
