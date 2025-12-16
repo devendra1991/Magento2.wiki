@@ -233,3 +233,10 @@ sudo nano /usr/local/opensearch/opensearch-3.3.0/config/opensearch.yml
 
 Use `tail -f opensearch.log` to watch logs.
 
+## Verify OpenSearch is running
+
+`curl http://localhost:9200`
+
+<img width="652" height="369" alt="image" src="https://github.com/user-attachments/assets/3c5a1943-ca92-4bb7-be1a-f1f3150d034f" />
+
+
