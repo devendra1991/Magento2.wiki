@@ -325,3 +325,5 @@ Expected output from command execution.
 
 
 ## MariaDB 11 is now installed and ready to be used with Magento 2.4.x on WSL.
+
+## Install Magento using composer [Link](https://github.com/devendra1991/Magento2/wiki/Magento-Installation-using-composer)
