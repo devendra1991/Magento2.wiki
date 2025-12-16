@@ -291,6 +291,17 @@ Expected output from command execution.
 * Remove test database
 * Reload privilege tables
 
+## Enable and start MariaDB
+
+`sudo systemctl enable mariadb`
+
+`sudo systemctl start mariadb`
+
+
+**Check status/ Create Database and User:**
+
+`sudo systemctl status mariadb`
+
 ## Create Magento database and user
 
 **Login:**
@@ -308,17 +319,6 @@ Expected output from command execution.
 `FLUSH PRIVILEGES;`
 
 `EXIT;`
-
-## Enable and start MariaDB
-
-`sudo systemctl enable mariadb`
-
-`sudo systemctl start mariadb`
-
-
-**Check status:**
-
-`sudo systemctl status mariadb`
 
 
 ## MariaDB 11 is now installed and ready to be used with Magento 2.4.x on WSL.
