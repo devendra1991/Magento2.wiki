@@ -175,5 +175,61 @@ We'll install Composer globally:
 
 `sudo systemctl enable nginx`
 
+## Install OpenSearch
 
+**Go to a temporary folder:**
+
+`cd Download`
+
+**Download OpenSearch 2.19 (or latest 2.x):**
+
+`curl -LO https://artifacts.opensearch.org/releases/bundle/opensearch/2.19.0/opensearch-2.19.0-linux-x64.tar.gz`
+
+**Extract:**
+
+`tar -xzf opensearch-2.19.0-linux-x64.tar.gz`
+
+`mv opensearch-2.19.0 opensearch`
+
+`sudo mv opensearch /usr/local/`
+
+**Configure OpenSearch**
+
+sudo nano /usr/local/opensearch/opensearch-3.3.0/config/opensearch.yml
+
+**Add/modify:**
+
+`network.host: 127.0.0.1`
+
+`http.port: 9200`
+
+`discovery.type: single-node`
+
+`plugins.security.disabled: true`
+
+`knn.memory.circuit_breaker.limit: 1gb`
+
+
+## Start OpenSearch manually
+
+**Go to the OpenSearch folder:**
+
+`cd /usr/local/opensearch3/opensearch-3.3.0`
+
+`Run OpenSearch in the foreground:`
+
+`./bin/opensearch`
+
+* You’ll see startup logs in the terminal.
+* Keep this terminal open while using OpenSearch.
+
+## Run OpenSearch in background (optional)
+
+**If you want it to run in the background:**
+
+`nohup ./bin/opensearch/opensearch-3.3.0 > opensearch.log 2>&1 &`
+
+**Logs are stored in opensearch.log**
+
+Use `tail -f opensearch.log` to watch logs.
 
