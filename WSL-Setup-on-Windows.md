@@ -79,9 +79,7 @@ Software dependencies | You install
 
 # Manual Magento 2 required packages Setup (WSL Ubuntu)
 
-## Step 1: Install required packages
-
-## Install PHP 8.3 on WSL Ubuntu
+# Install PHP 8.3 on WSL Ubuntu
 
 `sudo apt update`
 
@@ -91,7 +89,7 @@ Software dependencies | You install
 
 `sudo apt update`
 
-## Install PHP 8.3 + required extensions
+# Install PHP 8.3 + required extensions
 
 `sudo apt install -y \`
   `php8.3 \`
@@ -114,7 +112,8 @@ Software dependencies | You install
 
 `php -v`
 
-## Install Git
+
+# Install Git
 
 `sudo apt update`
 
@@ -126,7 +125,8 @@ Software dependencies | You install
 
 `git --version`
 
-## Install Composer 2
+
+# Install Composer 2
 
 We'll install Composer globally:
 
@@ -160,7 +160,8 @@ We'll install Composer globally:
 
 `composer --version`
 
-## Install Nginx
+
+# Install Nginx
 
 `sudo apt install -y nginx`
 
@@ -178,7 +179,8 @@ We'll install Composer globally:
 
 `sudo systemctl enable nginx`
 
-## Install OpenSearch
+
+# Install OpenSearch
 
 **Go to a temporary folder:**
 
@@ -243,3 +245,63 @@ Use `tail -f opensearch.log` to watch logs.
 <img width="652" height="369" alt="image" src="https://github.com/user-attachments/assets/3c5a1943-ca92-4bb7-be1a-f1f3150d034f" />
 
 
+# Install  MariaDB 11
+
+## Add MariaDB repository
+
+sudo apt update
+sudo apt install -y software-properties-common dirmngr apt-transport-https ca-certificates
+sudo apt-key adv --fetch-keys 'https://mariadb.org/mariadb_release_signing_key.asc'
+sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] https://mirrors.ocf.berkeley.edu/mariadb/repo/11.0/ubuntu $(lsb_release -cs) main'
+
+## Install MariaDB 11
+
+`sudo apt update`
+
+`sudo apt install -y mariadb-server mariadb-client`
+
+**Verify version:**
+
+`mariadb --version`
+
+## Secure MariaDB installation
+
+`sudo mysql_secure_installation`
+
+* Set root password
+* Remove anonymous users
+* Disallow remote root login
+* Remove test database
+* Reload privilege tables
+
+## Create Magento database and user
+
+**Login:**
+
+`sudo mariadb -u root -p`
+
+**Inside MariaDB shell, run:**
+
+`CREATE DATABASE magento;`
+
+`CREATE USER 'magento'@'localhost' IDENTIFIED BY 'magento123';`
+
+`GRANT ALL PRIVILEGES ON magento.* TO 'magento'@'localhost';`
+
+`FLUSH PRIVILEGES;`
+
+`EXIT;`
+
+## Enable and start MariaDB
+
+`sudo systemctl enable mariadb`
+
+`sudo systemctl start mariadb`
+
+
+**Check status:**
+
+`sudo systemctl status mariadb`
+
+
+## MariaDB 11 is now installed and ready to be used with Magento 2.4.x on WSL.
