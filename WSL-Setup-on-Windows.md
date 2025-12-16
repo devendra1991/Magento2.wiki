@@ -74,7 +74,7 @@ Software dependencies | You install
 * GIT | ✔
 * Permissions | ✔
 
-# Manual Magento 2 Setup (WSL Ubuntu)
+# Manual Magento 2 required packages Setup (WSL Ubuntu)
 
 ## Step 1: Install required packages
 
