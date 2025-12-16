@@ -28,17 +28,25 @@
 
 **Paste:**
 
-upstream fastcgi_backend {
-server unix:/run/php/php8.3-fpm.sock;
-}
+`upstream fastcgi_backend {`
 
-#Magento Local
-server {
-  listen 80;
-  server_name magento.local;
-  set $MAGE_ROOT /var/www/html/magento;
-  include /var/www/html/magento/nginx.conf.sample;
-}
+`server unix:/run/php/php8.3-fpm.sock;`
+
+`}`
+
+`#Magento Local`
+
+`server {`
+
+  `listen 80;`
+
+  `server_name magento.local;`
+
+  `set $MAGE_ROOT /var/www/html/magento;`
+
+  `include /var/www/html/magento/nginx.conf.sample;`
+
+`}`
 
 **Enable site:**
 
