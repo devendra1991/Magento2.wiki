@@ -43,6 +43,9 @@ After reboot:
 
 **This is your Linux user, not Windows**
 
+<img width="333" height="576" alt="image" src="https://github.com/user-attachments/assets/c64300bb-b29d-4047-99d3-244bdd12d155" />
+
+
 # Step 4: Verify correct shell
 
 In Ubuntu terminal, run:
