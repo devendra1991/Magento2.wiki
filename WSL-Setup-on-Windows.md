@@ -221,7 +221,7 @@ sudo nano /usr/local/opensearch/opensearch-3.3.0/config/opensearch.yml
 
 `cd /usr/local/opensearch3/opensearch-3.3.0`
 
-`Run OpenSearch in the foreground:`
+**Run OpenSearch in the foreground:**
 
 `./bin/opensearch`
 
